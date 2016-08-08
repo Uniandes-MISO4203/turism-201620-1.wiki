@@ -18,7 +18,7 @@ Un paseo tiene una categoría, una fecha, un destino, un cupo, duración, tipo d
 
 El sistema debe proveer también el registro de usuarios y nuevas agencias, y el login y logout de los mismos. Todos los usuarios pueden cambiar sus contraseñas. Los usuarios del sistema son: 
 
-**Clientes:** Quienes seleccionan viajes del catálogo y los compran.
-**Agencias:** Ofrecen viajes de turismo.
-**Administradores:**  Configuran el sistema.
+* **Clientes:** Quienes seleccionan viajes del catálogo y los compran.
+* **Agencias:** Ofrecen viajes de turismo.
+* **Administradores:**  Configuran el sistema.
 
