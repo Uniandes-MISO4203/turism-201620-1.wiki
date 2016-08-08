@@ -1,7 +1,7 @@
 ## Casos de Uso
 
 * [R001 Login](R001 Login)
-* R002 Create an account
+* [R002 Create an account](R002 Create an account)
 * R003 View agency profile
 * R004 Edit agency  profile
 * R005 Create trip
