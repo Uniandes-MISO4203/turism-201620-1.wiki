@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R013 |
+|Id caso de uso:| R014 |
 |Nombre caso de uso:| Delete items to wishList |
 |Autor: | MISO 4203 |
 |Actor:| Client|
