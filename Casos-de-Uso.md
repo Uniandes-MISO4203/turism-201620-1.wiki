@@ -3,9 +3,9 @@
 * [R001 Login](R001 Login)
 * [R002 Create an account](R002 Create an account)
 * [R003 View agency profile](R003 View agency profile)
-* R004 Edit agency  profile (R004 Edit agency profile)
-* R005 Create trip (R005 Create trip)
-* R006 Edit trip  (R006 Edit trip)
+* [R004 Edit agency  profile] (R004 Edit agency profile)
+* [R005 Create trip] (R005 Create trip)
+* [R006 Edit trip]  (R006 Edit trip)
 * R007 Delete trip
 * R008 Get trip
 * R009 Create category
