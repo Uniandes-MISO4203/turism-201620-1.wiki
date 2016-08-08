@@ -2,8 +2,8 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R002 |
 |Nombre caso de uso:| Create an account |
-|Autor: | Diego Ruiz |
-|Actor:| Freelancer, ProjectSponsor |
+|Autor: | MISO 4203 |
+|Actor:| Agency, Client|
 |Resumen:| El actor crea una cuenta en la aplicación |
 |Precondición: | El usuario debe llenar todos los campos del formulario de registro |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación y selecciona login. |
