@@ -15,5 +15,5 @@
 1. No llegar tarde a clase
 2. Asistir alas reuniones pactadas
 3. Estar pendiente de las comunicaciones del grupo y participar.
-4. 
+4. 1 Reunión por hangouts semanal los sábados en la tarde.
 
