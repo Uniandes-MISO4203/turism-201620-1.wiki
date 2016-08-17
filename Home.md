@@ -5,8 +5,8 @@
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
 |    Diego Prieto   |           |   Líder    |
-|    Diana Espitia  |           |            |
-|    Diego Mahecha  |           |            |
+|    Diana Espitia  | dp.espita          |            |
+|    Diego Mahecha  | dh.mahecha          |            |
 |    Diego Salinas  |           |            |
 |    Laura Ariza    |           |            |
 
