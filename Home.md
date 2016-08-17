@@ -7,7 +7,7 @@
 |    Diego Prieto   |           |   Líder    |
 |    Diana Espitia  | dp.espita          |            |
 |    Diego Mahecha  | dh.mahecha          |            |
-|    Diego Salinas  |           |            |
+|    Diego Salinas  | da.salinas3247          |            |
 |    Laura Ariza    |           |            |
 
 # Reglas de Funcionamiento del Grupo
