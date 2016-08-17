@@ -22,4 +22,6 @@
 8. Cada miembro del equipo del equipo se compromete a estudiar las herramientas para el proyecto del curso. Si existen dudas se usarán los canales de comunicación establecidosl, y de ser necesario se organizará una reunión con todo el equipo.
 9. Ningún miembro del equipo puede subir código que no compile.
 10. Todos los miembros se comprometen a tener el ambiente local corriendo.
+11. Para que un documento esté listo para entregarse, al menos un miembro diferente al autor del documento, debe realizar revisión del mismo.
+12. Cada entrega debe estar lista a más tardar el domingo anterior a las 8pm.
 
