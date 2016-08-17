@@ -24,5 +24,5 @@
 10. Todos los miembros se comprometen a tener el ambiente local corriendo.
 11. Para que un documento esté listo para entregarse, al menos un miembro diferente al autor del documento, debe realizar revisión del mismo.
 12. Cada entrega debe estar lista a más tardar el domingo anterior a las 8pm.
-13. Actualizar frecuentemente 
+13. Actualizar frecuentemente la sección de lecciones aprendidas y los procedimientos que el equipo debe realizar.
 
