@@ -8,7 +8,7 @@
 |    Diana Espitia  | dp.espita          |            |
 |    Diego Mahecha  | dh.mahecha          |            |
 |    Diego Salinas  | da.salinas3247          |            |
-|    Laura Ariza    |           |            |
+|    Laura Ariza    | lm.ariza10          |            |
 
 # Reglas de Funcionamiento del Grupo
 
