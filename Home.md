@@ -1,10 +1,14 @@
  Proyecto: 
-## Grupo: 
+## Grupo: Diegosoft y asociadas
 ## Integrantes
 
 |Nombre| Login uniandes |Rol |
 |------|-----------|-------|
-|      |           |       |
+|    Diego Prieto   |           |   Líder    |
+|    Diana Espitia  |           |            |
+|    Diego Mahecha  |           |            |
+|    Diego Salinas  |           |            |
+|    Laura Ariza    |           |            |
 
 # Reglas de Funcionamiento del Grupo
 
