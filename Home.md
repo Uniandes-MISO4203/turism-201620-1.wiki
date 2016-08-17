@@ -15,5 +15,8 @@
 1. No llegar tarde a clase
 2. Asistir alas reuniones pactadas
 3. Estar pendiente de las comunicaciones del grupo y participar.
-4. 1 Reunión por hangouts semanal los sábados en la tarde.
+4. Una reunión semanal de seguimiento entre semana opcional. 
+5. Una Reunión por hangouts semanal los sábados en la tarde.
+6. Docuemntos de coedición los almacenamos en drive y los de entrega en teamworks y en github.
+7. Para facilitar la comunicación del equipo se usará whatsapp para preguntas rápidas y hangouts para las reuniones del equipo. 
 
