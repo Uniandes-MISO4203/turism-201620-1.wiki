@@ -7,6 +7,7 @@
 *Acción para mitigarlo: Cada miembro del equipo estudia los requerimientos del proyecto y en una reunión de todo el equipo, se discutirán las dudas e inquietudes al respecto. Se seguirán los estándares de documentación para facilitar la lectura de los requerimientos al equipo.
 
 3. Si el equipo  no trabaja de manera organizada y coordinada, entonces: el proyecto no cumplirá los requerimientos, tendrá retrasos importantes, mala calidad y el equipo no estará motivado.
-Acción para mitigarlo: Se realizarán 2 reunionas
+*Acción para mitigarlo: Se realizarán 2 reunionas semanales para hacer seguimiento del avance del proyecto. Tanbién se definen medios de comunicación para mantener a todo el equipo enterado del avance.
 
-4. 
+4. Si el equipo no logra configurar el ambiente, no va a ser posible cumplir con las entregas del proyecto.
+*Acción para mitigarlo: Se creará un manual de configuración y un espacio de lecciones aprendidas para compartir el conocimiento entre los miembros del equipo.
