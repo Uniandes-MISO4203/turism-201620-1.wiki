@@ -28,3 +28,6 @@ Objetivos individuales para el Ciclo 1
 * Nùmero de reuniones planeadas vs nùmero de reuniones de ejecutar.
 * Nùmero de entregas estimadas vs entregas realizadas.
 * Feedback grupal dónde se califica el trabajo en equipo de Excelente bueno o malo.
+* Nùmero de faltas individuales a las reuniones.
+* Al finalizar el ciclo se cumpla con la puerta de calidad de sonar.
+* Nùmero de errores o problemas reportados en el proceso de integración continua.
