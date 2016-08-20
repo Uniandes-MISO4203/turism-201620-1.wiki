@@ -23,6 +23,7 @@ Identificación de riesgos y planes de mitigación
 Roles y responsabilidades
 
 ## Medición
+*De los 5 requerimientos que se deben desarrollar para el ciclo, cuantos se completaron exitosamente.
 * Nùmero de riesgos identificados / el nùmero de planes de mitigación < 1 entre màs lejano de 1 mejor.
 * Nùmero de reuniones planeadas vs nùmero de reuniones de ejecutar.
 * Nùmero de entregas estimadas vs entregas realizadas.
