@@ -11,16 +11,16 @@ Objetivos individuales para el Ciclo 1
 
 * Sea parte de un equipo de trabajo y haya participado en la definición y haya aceptado las reglas de funcionamiento del grupo. 
 * Haya participado en el análisis del estado actual de la aplicación y en la construcción de:
-* Dashboard de Sonar y análisis de los resultados de las métricas
-* Entendimiento de la Arquitectura de la aplicación
-* Entendimiento de las Tecnologías utilizadas
-* Proceso de integración continua utilizando github, travis y sonar
-* Caracterización y priorización de los requerimientos
-* Implementación de al menos un requerimiento de los propuestos.
+  1. Dashboard de Sonar y análisis de los resultados de las métricas
+  2. Entendimiento de la Arquitectura de la aplicación
+  3. Entendimiento de las Tecnologías utilizadas
+  4. Proceso de integración continua utilizando github, travis y sonar
+  5. Caracterización y priorización de los requerimientos
+  6. Implementación de al menos un requerimiento de los propuestos.
 * Haya participado con el equipo en la construcción de una estrategia para el proyecto, esto es:
-Alcance de cada ciclo basado en una estimación inicial y en el estado actual del proyecto
-Identificación de riesgos y planes de mitigación
-Roles y responsabilidades
+  7. Alcance de cada ciclo basado en una estimación inicial y en el estado actual del proyecto
+  8. Identificación de riesgos y planes de mitigación
+  9. Roles y responsabilidades
 
 ## Medición
 *De los 5 requerimientos que se deben desarrollar para el ciclo, cuantos se completaron exitosamente.
