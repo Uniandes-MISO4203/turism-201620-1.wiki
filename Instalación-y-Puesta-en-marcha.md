@@ -31,7 +31,7 @@ Esta configuración no es necesaria sí por lo menos un miembro del grupo ya la 
 ### **Configurar Variables de Entorno**
 Esta configuración se hace usando el IDE NetBeans en Windows.
 
- 1. Importe los proyectos Turism.api y Turism.logic.
+ 1. Importe el proyecto de Tourism, el cual contiene los proyectos Tuorism.api y Tourism.logic, debe asegurarse de importarlo de forma correcta ya que las dependencias necesarias para que el proyecto sea ejecutado están configuradas también en este proyecto.
  2. Click derecho sobre Turism.api > Properties > Actions. Seleccione Run project click en el botón Add y seleccione Skip Tests
  3. Luego manualmente adicione estas variables de entorno, los valores de estas variables serán los generados en el paso de Configuración de Stormpath. Si usted se salto ese paso porque alguien ya había realizado la configuración, pídale al lider del proyecto que le entregue las credenciales.
 	 1. Env.STORMPATH_API_KEY_ID
