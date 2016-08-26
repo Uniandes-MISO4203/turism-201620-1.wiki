@@ -17,3 +17,6 @@
 |R013 Add items to wishList|Implementado |  | |
 |R014 Delete items to wishList|Implementado |  | |
 |R015 Get wishList|Implementado |  | |
+
+Posibles estados
+* Abierto, Implementado
