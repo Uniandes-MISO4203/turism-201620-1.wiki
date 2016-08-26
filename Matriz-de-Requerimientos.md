@@ -17,6 +17,9 @@
 |R013 Add items to wishList|Implementado |  |  |
 |R014 Delete items to wishList|Implementado |  |  |
 |R015 Get wishList|Implementado |  |  |
+|R016 Create FAQ|Abierto|  |  |
+|R017 Edit FAQ|Abierto|  |  |
+|R018 Delete FAQ|Abierto|  |  |
 
 Posibles estados
 * Nuevo, Abierto, Implementado
