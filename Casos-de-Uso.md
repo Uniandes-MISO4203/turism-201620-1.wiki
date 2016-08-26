@@ -17,5 +17,5 @@
 * [R015 Get wishList](R015 Get wishList)
 * [R016 Create FAQ](R016 Create FAQ)
 * [R017 Edit FAQ](R017 Edit FAQ)
-* [R018 Remove FAQ](R018 Remove a FAQ)
+* [R018 Delete FAQ](R018 Delete FAQ)
 
