@@ -15,7 +15,7 @@
 * [R013 Add items to wishList](R013 Add items to wishList)
 * [R014 Delete items to wishList](R014 Delete items to wishList)
 * [R015 Get wishList](R015 Get wishList)
-* [R016 Create a FAQ](R016 Create a FAQ)
-* [R017 Edit a FAQ](R017 Edit a FAQ)
-* [R018 Remove a FAQ](R018 Remove a FAQ)
+* [R016 Create FAQ](R016 Create FAQ)
+* [R017 Edit FAQ](R017 Edit a FAQ)
+* [R018 Remove FAQ](R018 Remove a FAQ)
 
