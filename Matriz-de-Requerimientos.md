@@ -2,21 +2,21 @@
 
 |Req |Estado | Revisado por| Comentarios | Fecha|
 |---------|--------|------------|------|------|
-|R001 Login|Implementado|  |  | |
-|R002 Create an account|Implementado |  | |
-|R003 View agency profile|Implementado |  | |
-|R004 Edit agency profile|Implementado |  | |
-|R005 Create trip|Abierto | Se deben agregar nuevos campos al formulario de un viaje  | |
-|R006 Edit trip|Abierto | Se deben agregar nuevos campos al formulario de un viaje | |
-|R007 Delete trip|Implementado |  | |
-|R008 View detail trip|Abierto | Se deben agregar nuevos campos a la vista del detalle de un viaje | |
-|R009 Create category|Implementado |  | |
-|R010 Delete category|Implementado |  | |
-|R011 View detailcategory|Implementado |  | |
-|R012 Edit category|Implementado |  | |
-|R013 Add items to wishList|Implementado |  | |
-|R014 Delete items to wishList|Implementado |  | |
-|R015 Get wishList|Implementado |  | |
+|R001 Login|Implementado|  |  |  |
+|R002 Create an account|Implementado |  |  |
+|R003 View agency profile|Implementado |  |  |
+|R004 Edit agency profile|Implementado |  |  |
+|R005 Create trip|Abierto |  | Se deben agregar nuevos campos al formulario de un viaje |
+|R006 Edit trip|Abierto |  | Se deben agregar nuevos campos al formulario de un viaje |
+|R007 Delete trip|Implementado |  |  |
+|R008 View detail trip|Abierto |  | Se deben agregar nuevos campos a la vista del detalle de un viaje |
+|R009 Create category|Implementado |  |  |
+|R010 Delete category|Implementado |  |  |
+|R011 View detailcategory|Implementado |  |  |
+|R012 Edit category|Implementado |  |  |
+|R013 Add items to wishList|Implementado |  |  |
+|R014 Delete items to wishList|Implementado |  |  |
+|R015 Get wishList|Implementado |  |  |
 
 Posibles estados
 * Nuevo, Abierto, Implementado
