@@ -6,10 +6,10 @@
 |R002 Create an account|Implementado |  | |
 |R003 View agency profile|Implementado |  | |
 |R004 Edit agency profile|Implementado |  | |
-|R005 Create trip|Implementado |  | |
-|R006 Edit trip|Implementado |  | |
+|R005 Create trip|Abierto | Se deben agregar nuevos campos al formulario de un viaje  | |
+|R006 Edit trip|Abierto | Se deben agregar nuevos campos al formulario de un viaje | |
 |R007 Delete trip|Implementado |  | |
-|R008 View detail trip|Implementado |  | |
+|R008 View detail trip|Abierto | Se deben agregar nuevos campos a la vista del detalle de un viaje | |
 |R009 Create category|Implementado |  | |
 |R010 Delete category|Implementado |  | |
 |R011 View detailcategory|Implementado |  | |
@@ -19,4 +19,4 @@
 |R015 Get wishList|Implementado |  | |
 
 Posibles estados
-* Abierto, Implementado
+* Nuevo, Abierto, Implementado
