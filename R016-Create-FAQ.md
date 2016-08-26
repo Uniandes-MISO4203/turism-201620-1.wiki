@@ -2,7 +2,7 @@
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R0016 |
 |Nombre caso de uso:| Create FAQ|
-|Autor: | MISO 4203 |
+|Autor: | Laura Ariza |
 |Actor:| Agency |
 |Resumen:| El actor puede crear una pregunta frecuente de una Agencia en la aplicación |
 |Precondición: | El usuario debe estar autenticado en la aplicación y tener permisos de agencia |
