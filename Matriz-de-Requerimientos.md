@@ -17,10 +17,10 @@
 |R013 Add items to wishList|Implementado |  |  |
 |R014 Delete items to wishList|Implementado |  |  |
 |R015 Get wishList|Implementado |  |  |
-|R016 Create FAQ|Abierto|  |  |
-|R017 Edit FAQ|Abierto|  |  |
-|R018 Delete FAQ|Abierto|  |  |
-|R019 Create Comment|Abierto| | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. |
+|R016 Create FAQ|Implementado|  |  |
+|R017 Edit FAQ|Implementado|  |  |
+|R018 Delete FAQ|Implementado|  |  |
+|R019 Create Comment|Implementado| | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. |
 
 Posibles estados
 * Nuevo, Abierto, Implementado
