@@ -5,6 +5,10 @@
 
 # Matriz de requerimientos 
 
+
+Posibles estados
+* Nuevo, Abierto, Implementado
+
 |Req |Estado | Revisado por| Comentarios | Fecha|
 |---------|--------|------------|------|------|
 |R001 Login|Implementado|  |  |  |
@@ -26,6 +30,3 @@
 |R017 Edit FAQ|Implementado|  |  |
 |R018 Delete FAQ|Implementado|  |  |
 |R019 Create Comment|Implementado| | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. |
-
-Posibles estados
-* Nuevo, Abierto, Implementado
