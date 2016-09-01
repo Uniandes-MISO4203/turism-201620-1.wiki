@@ -1,5 +1,6 @@
 # Convención de nombramiento para Commit
 [R# - Nombre del requerimiento, ...] - Descripción de los cambios realizados
+
 [R002 - Create an account] - Añadir el campo de nombre de empresa cuando el nuevo usuario sea una agencia.
 
 # Matriz de requerimientos 
