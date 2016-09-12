@@ -19,3 +19,6 @@
 * [R017 Edit FAQ](R017 Edit FAQ)
 * [R018 Delete FAQ](R018 Delete FAQ)
 * [R019 Create Comment](R019 Create Comment)
+* [R020 Create Tax](R0120 Create Tax)
+* [R021 Edit Tax](R021 Edit Tax)
+* [R022 Delete Tax](R022 Delete Tax)
