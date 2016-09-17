@@ -33,3 +33,6 @@ Posibles estados
 |R020 Create Tax|Implementado| | |
 |R021 Edit Tax|Implementado| | |
 |R022 Delete Tax|Implementado| | |
+|R023 Create Content|Implementado| | |
+|R024 Edit Content|Implementado| | |
+|R025 Delete Content|Implementado| | |
