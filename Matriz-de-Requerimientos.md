@@ -30,3 +30,6 @@ Posibles estados
 |R017 Edit FAQ|Implementado|  |  |
 |R018 Delete FAQ|Implementado|  |  |
 |R019 Create Comment|Implementado| | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. |
+|R020 Create Comment|Implementado| | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. |
+|R021 Create Comment|Implementado| | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. |
+|R022 Create Comment|Implementado| | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. |
