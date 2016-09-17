@@ -1,6 +1,6 @@
 |  | |
 |----------------------|-------------------------------------------|
-|Id caso de uso:| R0020 |
+|Id caso de uso:| R020 |
 |Nombre caso de uso:| Create Tax|
 |Autor: | Laura Ariza |
 |Actor:| Agency |
@@ -10,7 +10,8 @@
 |                        | 2. EL usuario selecciona la opción de _Agencia_ del menú principal de la aplicación. |
 |                        | 3. EL usuario selecciona la opción de _Viajes_ del menú de Agencia. |
 |                        | 4. EL usuario selecciona la opción de viaje del menú principal de la aplicación. |
-|                        | 5. El usuario puede crear un Impuesto llenando los campos del formulario de Impuesto en la     aplicación.|
-|                        | 6. El usuario guarda el impuesto seleccionando el boton Save en el formulario. |
+|                        | 5. EL usuario selecciona la opción de adicionar impuesto del menú principal de la aplicación. |
+|                        | 6. El usuario puede crear un Impuesto llenando los campos del formulario de Impuesto en la     aplicación.|
+|                        | 7. El usuario guarda el impuesto seleccionando el botón Save en el formulario. |
 |Postcondición:| Se puede ver el Impuesto en el detalle del viaje|
 |Caminos de excepción: | |
