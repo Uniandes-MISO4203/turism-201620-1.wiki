@@ -38,5 +38,5 @@ Posibles estados
 |R025 Delete Content|Implementado| | |
 |R026 Create Rating|Implementado| | |
 |R027 Edit Rating|Implementado| | |
-¬R028 Delete Rating|Implementado| | |
+|R028 Delete Rating|Implementado| | |
 |R029 View Ratings|Implementado| | |
