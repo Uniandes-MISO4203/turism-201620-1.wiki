@@ -22,3 +22,4 @@
 * [R020 Create Tax](R020 Create Tax)
 * [R021 Edit Tax](R021 Edit Tax)
 * [R022 Delete Tax](R022 Delete Tax)
+* [R023 Create News](R023 Create News)
