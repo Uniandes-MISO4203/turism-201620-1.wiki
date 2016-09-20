@@ -40,3 +40,6 @@ Posibles estados
 |R027 Edit Rating|Implementado| | |
 |R028 Delete Rating|Implementado| | |
 |R029 View Ratings|Implementado| | |
+|R030 Create News|Implementado| | |
+|R031 Edit News|Implementado| | |
+|R032 Delete News|Implementado| | |
