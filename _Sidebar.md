@@ -1,4 +1,4 @@
-## Documentacion de Ciclos
+## Documentación General
 ### Inicio
    * [Descripción global del proyecto](Descripción global)
    * [Objetivos](Objetivos)
