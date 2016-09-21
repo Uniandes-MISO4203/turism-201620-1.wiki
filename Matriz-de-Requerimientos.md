@@ -15,10 +15,10 @@ Posibles estados
 |R002 Create an account|Implementado |  |  | C0 |
 |R003 View agency profile|Implementado |  |  | C0 |
 |R004 Edit agency profile|Implementado |  |  | C0 |
-|R005 Create trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes | C0, C1 |
-|R006 Edit trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes | C0, C1 |
+|R005 Create trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes. Diana espitia ( Cupo y duracion), Diego Salinas (Tipo transporte y requerimientos especiales, Diego Maecha (Origen, Destino y Fecha)  | C0, C1 |
+|R006 Edit trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes. Diana espitia ( Cupo y duracion), Diego Salinas (Tipo transporte y requerimientos especiales, Diego Maecha (Origen, Destino y Fecha) | C0, C1 |
 |R007 Delete trip|Implementado |  |  | C0 |
-|R008 View detail trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha  | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes | C0, C1 |
+|R008 View detail trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha  | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes. Diana espitia ( Cupo y duracion), Diego Salinas (Tipo transporte y requerimientos especiales, Diego Maecha (Origen, Destino y Fecha)  | C0, C1 |
 |R009 Create category|Implementado |  |  | C0 |
 |R010 Delete category|Implementado |  |  | C0 |
 |R011 View detailcategory|Implementado |  |  | C0 |
