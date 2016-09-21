@@ -1,8 +1,12 @@
 
+## Inicial 
 ![](https://api.genmymodel.com/projects/_yZquYDPfEeakfphiv8YEKQ/diagrams/_yZ1GcjPfEeakfphiv8YEKQ/png)
 
 ## Ciclo 1
 ![](https://api.genmymodel.com/projects/54c6855f-83e8-43b6-b41b-02b95fb83e8a/diagrams/_rKT2smtAEeaj4o_Vw1bWAQ/png)
+
+## Ciclo 2
+![](https://api.genmymodel.com/projects/653b928a-4fa4-417d-922c-d56159702bf4/diagrams/_rKT2smtAEeaj4o_Vw1bWAQ/png)
 
 ## Glosario
 
@@ -15,6 +19,10 @@
 |Item   | Elemento de la lista de deseos de un cliente `wishlist`. Cada ítem hace referencia a un viaje.|
 |Comment| Hace referencia a un comentario que se hace sobre un viaje. |
 |FAQ    | Lista de Preguntas y respuestas frecuentes acerca de una agencia. |
+|Raiting | Entidad que representa la calificación de un Viaje  |
+|Tax| Entidad que representa el desglose de impuestos asociados a un viaje  |
+|News| Novedades sobre un viaje publicadas por la agencia  |
+|Content| Contenido variado que puede publicar una agencia sobre un viaje |
 
 |Issues:                          |
 |---------------------------------|
