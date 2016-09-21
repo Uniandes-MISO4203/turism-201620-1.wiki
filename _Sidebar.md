@@ -1,4 +1,4 @@
-## Ciclo 1
+## Documentacion de Ciclos
 ### Inicio
    * [Descripción global del proyecto](Descripción global)
    * [Objetivos](Objetivos)
