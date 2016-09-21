@@ -2,7 +2,7 @@
 ### Inicio
    * [Descripción global del proyecto](Descripción global)
    * [Objetivos](Objetivos)
-   * [Modelo conceptual inicial](Modelo conceptual inicial)
+   * [Modelo conceptual](Modelo conceptual inicial)
    * [Casos de Uso](Casos de Uso)
    * [Matriz Requerimientos](Matriz de Requerimientos)
    * [Riesgos](Riesgos)
