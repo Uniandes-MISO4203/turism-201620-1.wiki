@@ -9,37 +9,37 @@
 Posibles estados
 * Nuevo, Abierto, Implementado
 
-| Req | Estado | Responsables | Comentarios |
-|--------|--------|-----------|-------------------------- |
-|R001 Create an account|Implementado |  |  |
-|R002 Create an account|Implementado |  |  |
-|R003 View agency profile|Implementado |  |  |
-|R004 Edit agency profile|Implementado |  |  |
-|R005 Create trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes |
-|R006 Edit trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes |
-|R007 Delete trip|Implementado |  |  |
-|R008 View detail trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha  | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes |
-|R009 Create category|Implementado |  |  |
-|R010 Delete category|Implementado |  |  |
-|R011 View detailcategory|Implementado |  |  |
-|R012 Edit category|Implementado |  |  |
-|R013 Add items to wishList|Implementado |  |  |
-|R014 Delete items to wishList|Implementado |  |  |
-|R015 Get wishList|Implementado |  |  |
-|R016 Create FAQ|Implementado| Laura Ariza  |  |
-|R017 Edit FAQ|Implementado| Laura Ariza  |  |
-|R018 Delete FAQ|Implementado| Laura Ariza  |  |
-|R019 Create Comment|Implementado| Diego Prieto | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. |
-|R020 Create Tax|Implementado| Laura Ariza | |
-|R021 Edit Tax|Implementado| Laura Ariza | |
-|R022 Delete Tax|Implementado| Laura Ariza | |
-|R023 Create Content|Implementado| Diego Maecha | |
-|R024 Edit Content|Implementado| Diego Maecha | |
-|R025 Delete Content|Implementado| Diego Maecha | |
-|R026 Create Rating|Implementado| Diego Salinas | |
-|R027 Edit Rating|Implementado| Diego Salinas | |
-|R028 Delete Rating|Implementado| Diego Salinas | |
-|R029 View Ratings|Implementado| Diego Salinas | |
-|R030 Create News|Implementado| Diana Espitia | |
-|R031 Edit News|Implementado| Diana Espitia | |
-|R032 Delete News|Implementado| Diana Espitia | |
+| Req | Estado | Responsables | Comentarios | Ciclo (Cx) |
+|--------|--------|-----------|-------------------------- |----|
+|R001 Login |Implementado |  |  | C0 |
+|R002 Create an account|Implementado |  |  | C0 |
+|R003 View agency profile|Implementado |  |  | C0 |
+|R004 Edit agency profile|Implementado |  |  | C0 |
+|R005 Create trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes | C0, C1 |
+|R006 Edit trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes | C0, C1 |
+|R007 Delete trip|Implementado |  |  | C0 |
+|R008 View detail trip|Implementado | Diana Espitia, Diego Salinas, Diego Maecha  | Se agregaron nuevos campos al formulario de un viaje, cada responsable agrega 2 campos de los faltantes | C0, C1 |
+|R009 Create category|Implementado |  |  | C0 |
+|R010 Delete category|Implementado |  |  | C0 |
+|R011 View detailcategory|Implementado |  |  | C0 |
+|R012 Edit category|Implementado |  |  | C0 |
+|R013 Add items to wishList|Implementado |  |  | C0 |
+|R014 Delete items to wishList|Implementado |  |  | C0 |
+|R015 Get wishList|Implementado |  |  | C0 |
+|R016 Create FAQ|Implementado| Laura Ariza  |  | C1 |
+|R017 Edit FAQ|Implementado| Laura Ariza  |  | C1 |
+|R018 Delete FAQ|Implementado| Laura Ariza  |  | C1 |
+|R019 Create Comment|Implementado| Diego Prieto | Se debe realizar hotfix para eliminar la relación con Client que ha causado algunos problemas con los servicios REST. | C1 |
+|R020 Create Tax|Implementado| Laura Ariza | | C2 |
+|R021 Edit Tax|Implementado| Laura Ariza | | C2 |
+|R022 Delete Tax|Implementado| Laura Ariza | | C2 |
+|R023 Create Content|Implementado| Diego Maecha | | C2 |
+|R024 Edit Content|Implementado| Diego Maecha | | C2 |
+|R025 Delete Content|Implementado| Diego Maecha | | C2 |
+|R026 Create Rating|Implementado| Diego Salinas | | C2 |
+|R027 Edit Rating|Implementado| Diego Salinas | | C2 |
+|R028 Delete Rating|Implementado| Diego Salinas | | C2 |
+|R029 View Ratings|Implementado| Diego Salinas | | C2 |
+|R030 Create News|Implementado| Diana Espitia | | C2 |
+|R031 Edit News|Implementado| Diana Espitia | | C2 |
+|R032 Delete News|Implementado| Diana Espitia | | C2 |
