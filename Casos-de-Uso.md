@@ -23,5 +23,5 @@
 * [R021 Edit Tax](R021 Edit Tax)
 * [R022 Delete Tax](R022 Delete Tax)
 * [R023 Create Content](R023 Create Content)
-* [R024 Edit Content](R021 Edit Content)
-* [R025 Delete Content](R022 Delete Content)
+* [R024 Edit Content](R024 Edit Content)
+* [R025 Delete Content](R025 Delete Content)
