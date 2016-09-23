@@ -1,7 +1,7 @@
 |  | |
 |----------------------|-------------------------------------------|
 |Id caso de uso:| R023 |
-|Nombre caso de uso:| Create Tax|
+|Nombre caso de uso:| Create Content|
 |Autor: | Diego Mahecha |
 |Actor:| Agency |
 |Resumen:| El actor puede crear un contenido(Video, Imagenes) para asociar asociar a un viaje |
