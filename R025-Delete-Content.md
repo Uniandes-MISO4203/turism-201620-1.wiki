@@ -4,7 +4,7 @@
 |Nombre caso de uso:| Delete content|
 |Autor: | Diego Mahecha |
 |Actor:| Agency |
-|Resumen:| El actor puede borrar un impuesto en la aplicación |
+|Resumen:| El actor puede borrar un contenido en la aplicación |
 |Precondición: | El usuario debe estar autenticado en la aplicación y tener al menos una habilidad registrada |
 |Curso básico de eventos:| 1. El usuario ingresa a la aplicación con el caso de uso R001. |
 |                        | 2. EL usuario selecciona la opción de _Trip_ del menú principal de la aplicación. |
