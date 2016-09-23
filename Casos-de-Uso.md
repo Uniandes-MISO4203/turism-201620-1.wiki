@@ -25,3 +25,6 @@
 * [R023 Create Content](R023 Create Content)
 * [R024 Edit Content](R024 Edit Content)
 * [R025 Delete Content](R025 Delete Content)
+* [R030 Create News](R030 Create News)
+* [R031 Edit News](R031 Edit News)
+* [R032 Delete News](R032 Delete News)
