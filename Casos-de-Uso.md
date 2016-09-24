@@ -28,6 +28,7 @@
 * [R026 Create Rating](R026 Create Rating)
 * [R027 Edit Rating](R027 Edit Rating)
 * [R028 Delete Rating](R028 Delete Rating)
+* [R029 View Ratings](R029 View Ratings)
 * [R030 Create News](R030 Create News)
 * [R031 Edit News](R031 Edit News)
 * [R032 Delete News](R032 Delete News)
