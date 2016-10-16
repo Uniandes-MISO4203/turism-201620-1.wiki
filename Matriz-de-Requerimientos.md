@@ -40,6 +40,6 @@ Posibles estados
 |R027 Edit Rating|Implementado| Diego Salinas | | C2 |
 |R028 Delete Rating|Implementado| Diego Salinas | | C2 |
 |R029 View Ratings|Implementado| Diego Salinas | | C2 |
-|R030 Create News|Implementado| Diana Espitia |Se debe hacer un ajuste para que refresque al momento de guardar el contenido | C2 |
+|R030 Create News|Implementado| Diana Espitia | | C2 |
 |R031 Edit News|Implementado| Diana Espitia | | C2 |
 |R032 Delete News|Implementado| Diana Espitia | | C2 |
