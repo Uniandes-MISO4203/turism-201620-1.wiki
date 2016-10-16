@@ -33,7 +33,7 @@ Posibles estados
 |R020 Create Tax|Implementado| Laura Ariza | | C2 |
 |R021 Edit Tax|Implementado| Laura Ariza | | C2 |
 |R022 Delete Tax|Implementado| Laura Ariza | | C2 |
-|R023 Create Content|Implementado| Diego Mahecha |Se debe hacer un ajuste para que refresque al momento de guardar el contenido | C2 |
+|R023 Create Content|Implementado| Diego Mahecha || C2 |
 |R024 Edit Content|Implementado| Diego Mahecha | | C2 |
 |R025 Delete Content|Implementado| Diego Mahecha | | C2 |
 |R026 Create Rating|Implementado| Diego Salinas | | C2 |
