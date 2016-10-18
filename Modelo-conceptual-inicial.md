@@ -6,7 +6,7 @@
 ![](https://api.genmymodel.com/projects/54c6855f-83e8-43b6-b41b-02b95fb83e8a/diagrams/_rKT2smtAEeaj4o_Vw1bWAQ/png)
 
 ## Ciclo 2
-![](https://api.genmymodel.com/projects/653b928a-4fa4-417d-922c-d56159702bf4/diagrams/_rKT2smtAEeaj4o_Vw1bWAQ/png)
+![](https://api.genmymodel.com/projects/779f499f-c7a1-49dc-9279-290bee8969cf/diagrams/_rKT2smtAEeaj4o_Vw1bWAQ/png)
 
 ## Glosario
 
