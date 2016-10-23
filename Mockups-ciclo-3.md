@@ -5,5 +5,8 @@
 ###Home Visitante
 ![](https://lh5.googleusercontent.com/_LKTAHfFZqMLAjN5mLklrI8pOWUROOLqwL6e7kdQpIT9TOdVodZXpDjDVpb4ZkOrkC1oDqUTzlcZCNI=w1366-h659)
 
-###Comentarios
+###Comentarios usuario
 ![](https://lh6.googleusercontent.com/N8igk1kllVkVKYZu9pvRe35935zEBwyZrHd01HEAxQ8pS1oGFAavcJmjVA5fdanbZLszAm5SdzQSy2s=w1366-h659)
+
+###Comentarios Visitante
+![](https://lh5.googleusercontent.com/kjhQRc_UIfXK1l9PmDtK9tb1ySa-TEtumWrKyvnFWp01GszYAR5TGMsMvH3Uv9Ll3xzyZenJocFutkw=w1366-h659)
