@@ -6,4 +6,4 @@
 ![](https://lh5.googleusercontent.com/_LKTAHfFZqMLAjN5mLklrI8pOWUROOLqwL6e7kdQpIT9TOdVodZXpDjDVpb4ZkOrkC1oDqUTzlcZCNI=w1366-h659)
 
 ###Comentarios
-https://lh6.googleusercontent.com/N8igk1kllVkVKYZu9pvRe35935zEBwyZrHd01HEAxQ8pS1oGFAavcJmjVA5fdanbZLszAm5SdzQSy2s=w1366-h659
+![](https://lh6.googleusercontent.com/N8igk1kllVkVKYZu9pvRe35935zEBwyZrHd01HEAxQ8pS1oGFAavcJmjVA5fdanbZLszAm5SdzQSy2s=w1366-h659)
