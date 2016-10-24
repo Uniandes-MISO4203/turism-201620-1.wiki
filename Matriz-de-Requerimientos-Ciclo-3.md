@@ -18,15 +18,11 @@
 |R39|Implementado|Backend y Test: Diana Espitia. Front End: Laura Ariza|En la vista de usuario Cliente (registrado): Mejorar vista de deseos. Crear una opción de wishlist directa en el menú superior (facilitar navegación), embellecer lista de deseos|S2|
 |R46|Implementado|Laura Ariza|Embellecimiento del front en general Mejorar la interface usuario de la aplicación en cuanto a colores, distribución de la info y visualización.|S3|
 |R36|Implementado|Backend y Test: Diego Mahecha Front End: Laura Ariza|Añadir campos a un cliente direccion, teléfono,documento identificación. Actualización de back, front y test Backend y Test:|S3|
-|R35|Implementado|Backend calificacion: Diego Salinas Backend Comentario: Diego Prieto Front End: Laura Ariza|Vistas promocionales: En la vista de galería y detalle de un trip (Usuario visitante o cliente). En la galería (de trips de visitante o cliente), debe estar la información de calificación y de comentarios de otros usuarios. |S3|
+|R35|80% (está pendiente un resolver un problema en comentarios)|Backend calificacion: Diego Salinas Backend Comentario: Diego Prieto Front End: Laura Ariza|Vistas promocionales: En la vista de galería y detalle de un trip (Usuario visitante o cliente). En la galería (de trips de visitante o cliente), debe estar la información de calificación y de comentarios de otros usuarios. |S3|
 
 
 
 
-
-
-
-80% (está pendiente un resolver un problema en comentarios)
 
 
 
