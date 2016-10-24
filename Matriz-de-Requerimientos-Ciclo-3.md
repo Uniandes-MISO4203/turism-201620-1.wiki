@@ -17,6 +17,18 @@
 |R43|Implementado|Diego Prieto|Debe haber un rol "visitante" que no necesite ingresar (login) para ver los paquetes turísticos (viajes) . El login es importante si se va a comprar o a ingresar algo en la lista de deseos, o va a comentar. Decidir cuándo si se requiere login y cuándo no.| S2 |
 |R39|Implementado|Backend y Test: Diana Espitia. Front End: Laura Ariza|En la vista de usuario Cliente (registrado): Mejorar vista de deseos. Crear una opción de wishlist directa en el menú superior (facilitar navegación), embellecer lista de deseos|S2|
 |R46|Implementado|Laura Ariza|Embellecimiento del front en general Mejorar la interface usuario de la aplicación en cuanto a colores, distribución de la info y visualización.|S3|
+|R36|Implementado|Backend y Test: Diego Mahecha Front End: Laura Ariza|Añadir campos a un cliente direccion, teléfono,documento identificación. Actualización de back, front y test Backend y Test:|S3|
+
+
+
+
+
+
+
+Diego Mahecha 
+
+Front End:
+Laura Ariza
 
 
 
