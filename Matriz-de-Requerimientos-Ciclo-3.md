@@ -11,13 +11,18 @@
 |Wiki|Implementado| Diego Mahecha| Se debe organizar mejor los contenidos de la wiki hasta la fecha. Separar contenidos por ciclo, realizar actualizaciones de ciclo 2 que falten, actualizar matriz de roles, y preparar links/paginas para contenidos del ciclo 3 (estructura) | S2 |
 |Modelo de Datos|Implementado| Diego Mahecha, Diego Salinas, Diana Espitia| Actualizar el mapa conceptual en gen my model para el ciclo 3, de acuerdo a lo que necesite para cumplir sus requerimientos | S2 |
 |Mockups|Implementado| Laura Ariza| Creación de mockups de navegación para presentar una propuesta de embellecimiento de la interfaz a implementar. Principalmente del lado del cliente y zona pública | S2 |
-|R33|Implementado| Laura Ariza| Debe haber Banner y Footer con información sobre la aplicación, la compañía (el grupo).| S2 |
+|R33|Implementado| Diego Prieto| Debe haber Banner y Footer con información sobre la aplicación, la compañía (el grupo).| S2 |
+|R44|Implementado| Backend y Test:  Diego Salinas, Front End: Laura Ariza| Los viajes deben tener una categoría (Turismo Lujo, Turismo en Familia, Mochileros), un destino, un precio, una descripción (dia por dia), una fecha y duración y una lista de cosas que incluye y no incluye | S2 |
 
 
 
 
 
-Diego Prieto
+
+
+
+
+
 
 
 
