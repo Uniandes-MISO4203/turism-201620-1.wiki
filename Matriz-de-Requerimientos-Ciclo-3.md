@@ -13,6 +13,8 @@
 |Mockups|Implementado| Laura Ariza| Creación de mockups de navegación para presentar una propuesta de embellecimiento de la interfaz a implementar. Principalmente del lado del cliente y zona pública | S2 |
 |R33|Implementado| Diego Prieto| Debe haber Banner y Footer con información sobre la aplicación, la compañía (el grupo).| S2 |
 |R44|Implementado| Backend y Test:  Diego Salinas, Front End: Laura Ariza| Los viajes deben tener una categoría (Turismo Lujo, Turismo en Familia, Mochileros), un destino, un precio, una descripción (dia por dia), una fecha y duración y una lista de cosas que incluye y no incluye | S2 |
+|R34|Implementado|Backend y Test: Diego Salinas, Front End: Laura Ariza |Redirección de galería a detalle del trip vistas promocionales:En la vista de galería y detalle de un trip (Usuario visitante o cliente), en la galería (de trips de visitante o cliente), al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen)| S2 |
+
 
 
 
