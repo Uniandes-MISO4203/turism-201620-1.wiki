@@ -1,5 +1,7 @@
 ###Matriz de Requerimientos Ciclo 3
 
+*Nota: La semana 1 fue utilizada para acciones de documentación, actualización de modelos, y planteamiento de acciones de mejora, entre otras tareas de gestión. 
+
 | Req | Estado | Responsables | Comentarios | Semana(Sx) |
 |--------|--------|-----------|-------------------------- |----|
 |Pago Deuda|Implementado | Diego Mahecha | Pago de deuda técnica en funcionalidad y test | S2 |
