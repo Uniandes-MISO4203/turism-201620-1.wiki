@@ -15,7 +15,7 @@
 |R44|Implementado| Backend y Test:  Diego Salinas, Front End: Laura Ariza| Los viajes deben tener una categoría (Turismo Lujo, Turismo en Familia, Mochileros), un destino, un precio, una descripción (dia por dia), una fecha y duración y una lista de cosas que incluye y no incluye | S2 |
 |R34|Implementado|Backend y Test: Diego Salinas, Front End: Laura Ariza |Redirección de galería a detalle del trip vistas promocionales:En la vista de galería y detalle de un trip (Usuario visitante o cliente), en la galería (de trips de visitante o cliente), al hacer click en la imagen debe llevarme a la información de detalle (no a la imagen)| S2 |
 |R43|Implementado|Diego Prieto|Debe haber un rol "visitante" que no necesite ingresar (login) para ver los paquetes turísticos (viajes) . El login es importante si se va a comprar o a ingresar algo en la lista de deseos, o va a comentar. Decidir cuándo si se requiere login y cuándo no.| S2 |
-|R39|Implementado|En la vista de usuario Cliente (registrado): Mejorar vista de deseos. Crear una opción de wishlist directa en el menú superior (facilitar navegación), embellecer lista de deseos|Backend y Test: Diana Espitia. Front End: Laura Ariza|S2|
+|R39|Implementado|Backend y Test: Diana Espitia. Front End: Laura Ariza|En la vista de usuario Cliente (registrado): Mejorar vista de deseos. Crear una opción de wishlist directa en el menú superior (facilitar navegación), embellecer lista de deseos|S2|
 
 
 
