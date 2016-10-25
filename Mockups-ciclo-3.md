@@ -6,10 +6,9 @@ https://drive.google.com/open?id=0B-wfFSVhTovhalhQZXNNbHF4M2c
 
 https://drive.google.com/open?id=0B-wfFSVhTovhYll1d2Fma1ZjUGc
 
-![](https://lh5.googleusercontent.com/_LKTAHfFZqMLAjN5mLklrI8pOWUROOLqwL6e7kdQpIT9TOdVodZXpDjDVpb4ZkOrkC1oDqUTzlcZCNI=w1366-h659)
-
 ###Home Visitante
-![](https://lh3.googleusercontent.com/nIYfMKZ304c-WsWRXr8B0GE0slz_5zOIZQJNt-B8hIdzHf14RApZdT4fkdfp72q7YRkc2beoKO0Y0Bg=w1366-h659)
+
+https://drive.google.com/open?id=0B-wfFSVhTovhcGcyYktRZzBneVE
 
 
 ###Comentarios usuario
