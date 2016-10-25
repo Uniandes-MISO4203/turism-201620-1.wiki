@@ -19,6 +19,7 @@ https://drive.google.com/open?id=0B-wfFSVhTovhTVJkMzZXSHNUUHM
 https://drive.google.com/open?id=0B-wfFSVhTovhcGcyYktRZzBneVE
 
 ###Crear Viaje
-![](https://lh6.googleusercontent.com/TDbgjJMScOXBO2p2QnXusLXsRX0zTrQ5hXxfwKXKvg5X3gbQXLGsyDiOJ8Z8mfjTR8aSFRZt3VjO5v0=w1366-h659)
+
+https://drive.google.com/open?id=0B-wfFSVhTovhRDYzNnFTNjlBVWc
 
 
