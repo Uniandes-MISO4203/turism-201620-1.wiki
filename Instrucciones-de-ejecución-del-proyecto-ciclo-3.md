@@ -1,4 +1,4 @@
-1. Descargar el proyecto del repositorio que corresponde a DiegoSoft
+1. Descargar el proyecto del repositorio que corresponde a DiegoSoft & asociadas
 2. Ir a carpeta turismo/../turismo api
 3. Ejecutar bower install para descargar dependencia de front. se uso el framework material para embellecimiento de la interfaz.
 
