@@ -10,10 +10,11 @@ https://drive.google.com/open?id=0B-wfFSVhTovhYll1d2Fma1ZjUGc
 
 ###Comentarios usuario
 
-https://drive.google.com/open?id=0B-wfFSVhTovhcGcyYktRZzBneVE
+
 
 ###Comentarios Visitante
-![](https://lh5.googleusercontent.com/kjhQRc_UIfXK1l9PmDtK9tb1ySa-TEtumWrKyvnFWp01GszYAR5TGMsMvH3Uv9Ll3xzyZenJocFutkw=w1366-h659)
+
+https://drive.google.com/open?id=0B-wfFSVhTovhcGcyYktRZzBneVE
 
 ###Comentarios Visitante
 ![](https://lh5.googleusercontent.com/kjhQRc_UIfXK1l9PmDtK9tb1ySa-TEtumWrKyvnFWp01GszYAR5TGMsMvH3Uv9Ll3xzyZenJocFutkw=w1366-h659)
