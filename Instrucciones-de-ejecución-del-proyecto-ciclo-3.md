@@ -6,4 +6,4 @@
 
 4. Ejecutar el script Insert.sql (se encuentra en la dirección https://uniandesedu.teamwork.com/tasks/9149094) para poblar la base de Datos. Se debe ingresar por la opción services y en la sección de DataBase desplegar la base de datos Turism de derby luego desplegar las tablas, elegir una, dar click derecho y escoger la opción Execute Command...Esta desplegará una consola donde se copia el script, se ejecuta y se elige la opción de ejecución.
 
-![](https://www.dropbox.com/s/8xygeinzb4jisco/2016-10-24-PHOTO-00001071.jpg?dl=0)
+![](https://firebasestorage.googleapis.com/v0/b/diegosoft-40060.appspot.com/o/2016-10-24-PHOTO-00001071.jpg?alt=media&token=57c3aea0-90e6-4c72-a37b-8dea1e23d01b)
