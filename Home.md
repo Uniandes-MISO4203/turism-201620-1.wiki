@@ -1,3 +1,5 @@
+> No encontré ni lo sobjetivos ni las métricas del Ciclo 4
+
  Proyecto: 
 ## Grupo: Diegosoft y asociadas
 ## Integrantes
