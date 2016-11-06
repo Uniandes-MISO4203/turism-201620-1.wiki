@@ -26,7 +26,7 @@
 * Revisar la implementación del diseño definido.
 
 
-##Líder de soporte - Diego Maecha
+##Líder de soporte - Diego Mahecha
 
 * Lidera herramientas, stormpath functionando. 
 * Integración tiempo antes. 
