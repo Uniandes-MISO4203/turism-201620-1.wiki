@@ -9,7 +9,7 @@
 * Rediseñar interfaz Cliente. (formularios CRUD)
 * Diseñar listas de chequeo
 * Análisis de Calidad
-* reflexión de Estrella de Mar
+* Reflexión de Estrella de Mar
 
 ###Diego Prieto
 * Rediseñar interfaz categorías. (formularios CRUD).
