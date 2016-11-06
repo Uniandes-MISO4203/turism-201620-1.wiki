@@ -13,7 +13,7 @@
 
 ###Diego Prieto
 * Rediseñar interfaz categorías. (formularios CRUD).
-* Presentación final.
+* Realizar Presentación final.
 * Rediseñar interfaz lista de deseos. (formularios CRUD).
 
 ###Diego Salinas
