@@ -28,4 +28,4 @@
 * Rediseñar interfaz FAQ. (formularios CRUD).
 
 
-Para más detalles revisar la planeación en TeamWork.
+Para más detalles revisar la planeación en TeamWork...
