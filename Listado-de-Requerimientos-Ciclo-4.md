@@ -26,3 +26,6 @@
 * Documentación de Valor Ganado
 * Rediseñar interfaz noticias. (formularios CRUD).
 * Rediseñar interfaz FAQ. (formularios CRUD).
+
+
+Para más detalles revisar la planeación en TeamWork.
