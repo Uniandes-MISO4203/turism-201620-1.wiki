@@ -8,7 +8,7 @@
 |R48|             | Laura Ariza | Rediseñar look and feel edit Agency   | S4 |
 |R49|             | Laura Ariza | Rediseñar look and feel list Agency   | S4 |
 |R50|             | Laura Ariza | Rediseñar look and feel new Agency    | S4 |
-|R51|             | Diego Mahecha | Rediseñar look and feel delete Client | S3 |
+|R51| Implementado | Diego Mahecha | Rediseñar look and feel delete Client | S3 |
 |R52|             | Diego Mahecha | Rediseñar look and feel detail Client | S2 |
 |R53|             | Diego Mahecha | Rediseñar look and feel edit Client   | S3 |
 |R54|             | Diego Mahecha | Rediseñar look and feel list Client   | S4 |
