@@ -48,6 +48,6 @@
 |R88| Implementado | Diego Salinas/Diego Mahecha | Documento fomal estrella de mar | S4 |
 |R89| Implementado | Diego Mahecha | Actualización de la Wiki   | S4 |
 |R90|              | Diego Prieto | Evaluacion listas de chequeo  | S4 |
-|R91|              | Diego Prieto | Documentación formal  Análisis de calidad   | S4 |
+|R91|              | Diego Prieto | Documentación formal Análisis de costos de la calidad   | S4 |
 |R92|             | Diego Prieto | Documento formal (valor ganado)   | S4 |
 |R93|             | Diego Prieto | Presentacion Final  | S4 |
