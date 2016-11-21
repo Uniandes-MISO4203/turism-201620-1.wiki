@@ -27,7 +27,7 @@
    * [Listado de Requerimientos](Listado de Requerimientos Ciclo 4)
    * [Instrucciones de ejecución del proyecto] (Instrucciones de ejecución del proyecto ciclo 4)
    * [Reflexión Estrella de Mar Grupal Ciclo 4](Reflexión Estrella de Mar Grupal Ciclo 4)
-   * [Reflexión Estrella de Mar Individual Ciclo 4](Reflexión Individual de Mar Grupal Ciclo 4)
+   * [Reflexión Estrella de Mar Individual Ciclo 4](Reflexión Estrella de Mar Individual de Mar Grupal Ciclo 4)
    * [Conclusiones](Conclusiones Ciclo 4)
    
  
