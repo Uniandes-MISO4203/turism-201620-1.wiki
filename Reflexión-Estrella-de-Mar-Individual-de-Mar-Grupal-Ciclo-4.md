@@ -1,9 +1,9 @@
 
 
-|Integrante| Seguir Haciendo |Hacer Más |Hacer Menos |Dejar de hacer |Empezar a hacer|
+|**Integrante| Seguir Haciendo |Hacer Más |Hacer Menos |Dejar de hacer |Empezar a hacer**|
 |----------|-----------------|----------|------------|---------------|---------------|
-| #Diego Prieto   |         |            |               |               |
-| #Diana Espitia  |         |            |               |               |
-| #Diego Mahecha  |Registrar tiempos en TeamWork. |Estudiar tecnologías de Front AngularJS y Angular Material|Quedarse en inconvenientes que pueden ser escalados por personas con mayor conocimiento|               | 
-| #Diego Salinas  |         |            |               |               | 
-| #Laura Ariza    |         |            |               |               |
+| **Diego Prieto**   |         |            |               |               |
+| **Diana Espitia**  |         |            |               |               |
+| **Diego Mahecha**  |Registrar tiempos en TeamWork. |Estudiar tecnologías de Front AngularJS y Angular Material|Quedarse en inconvenientes que pueden ser escalados por personas con mayor conocimiento|               | 
+|** Diego Salinas**  |         |            |               |               | 
+| **Laura Ariza**    |         |            |               |               |
