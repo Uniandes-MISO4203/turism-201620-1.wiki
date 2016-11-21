@@ -42,11 +42,12 @@
 |R82|             | Laura Ariza   | Rediseñar look and feel edit Trip   | S1 |
 |R83|             | Laura Ariza   | Rediseñar look and feel list Trip   | S1 |
 |R84|             | Laura Ariza   | Rediseñar look and feel new Trip    | S1 |
-|R85| Implementado | Diego Salinas | Planeacion de tareas en el teamworks   | S4 |
-|R86| Implementado | Diego Salinas/Diego Mahecha | Construcción listas de listas de chequeo | S4 |
-|R87| Implementado | Diego Salinas/Diego Mahecha | Documento fomal estrella de mar | S4 |
-|R88| Implementado | Diego Mahecha | Actualización de la Wiki   | S4 |
-|R89|              | Diego Prieto | Evaluacion listas de chequeo  | S4 |
-|R90|              | Diego Prieto | Documentación formal  Análisis de calidad   | S4 |
-|R91|             | Diego Prieto | Documento formal (valor ganado)   | S4 |
-|R92|             | Diego Prieto | Presentacion Final  | S4 |
+|R85| Implementado | Diego Salinas | Corrección de estilos y roles en el menu principal | S4 |
+|R86| Implementado | Diego Salinas | Planeacion de tareas en el teamworks   | S4 |
+|R87| Implementado | Diego Salinas/Diego Mahecha | Construcción listas de listas de chequeo | S4 |
+|R88| Implementado | Diego Salinas/Diego Mahecha | Documento fomal estrella de mar | S4 |
+|R89| Implementado | Diego Mahecha | Actualización de la Wiki   | S4 |
+|R90|              | Diego Prieto | Evaluacion listas de chequeo  | S4 |
+|R91|              | Diego Prieto | Documentación formal  Análisis de calidad   | S4 |
+|R92|             | Diego Prieto | Documento formal (valor ganado)   | S4 |
+|R93|             | Diego Prieto | Presentacion Final  | S4 |
