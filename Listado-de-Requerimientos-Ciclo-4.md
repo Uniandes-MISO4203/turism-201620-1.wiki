@@ -21,11 +21,11 @@
 |R61|             | Laura Ariza | Agregar comments (commentsView) en el home | S3 |
 |R62|             | Laura Ariza | Agregar faqs (faqsView) en el home  | S3 |
 |R63|             | Laura Ariza | Agregar news (newsView) en el home  | S3 |
-|R64|             |               | Rediseñar look and feel delete Item | S4 |
-|R65|             |               | Rediseñar look and feel detail Item | S4 |
-|R66|             |               | Rediseñar look and feel edit Item   | S4 |
-|R67|             |               | Rediseñar look and feel list Item  | S4 |
-|R68|             |               | Rediseñar look and feel new Item    | S4 |
+|R64|             | Diego Salinas | Rediseñar look and feel delete Item | S4 |
+|R65|             | Diego Salinas | Rediseñar look and feel detail Item | S4 |
+|R66|             | Diego Salinas | Rediseñar look and feel edit Item   | S4 |
+|R67|             | Diego Mahecha | Rediseñar look and feel list Item  | S4 |
+|R68|             | Diego Mahecha | Rediseñar look and feel new Item    | S4 |
 |R69|             | Diana Espitia | Rediseñar look and feel delete News | S2 |
 |R70|             | Diana Espitia | Rediseñar look and feel detail News | S2 |
 |R71|             | Diana Espitia | Rediseñar look and feel edit News   | S2 |
