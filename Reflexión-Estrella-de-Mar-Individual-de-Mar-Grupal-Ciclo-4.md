@@ -4,6 +4,6 @@
 |----------|-----------------|----------|------------|---------------|---------------|
 |    Diego Prieto   |         |            |               |               |
 |    Diana Espitia  |         |            |               |               |
-|    Diego Mahecha  |         |1. Estudiar tecnologías de Front AngularJS y Angular Material|               |               | 
+|    Diego Mahecha  |Registrar tiempos en TeamWork. |Estudiar tecnologías de Front AngularJS y Angular Material|Quedarse en inconvenientes que pueden ser escalados por personas con mayor conocimiento|               | 
 |    Diego Salinas  |         |            |               |               | 
 |    Laura Ariza    |         |            |               |               |
