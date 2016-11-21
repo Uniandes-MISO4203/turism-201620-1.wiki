@@ -1,7 +1,7 @@
 ##Líder de planeación - Diego Salinas
 
-* Subir tareas de ciclo 3
-* Verificar que el equipo use bien teamworks(que se registren los tiempos, que se comenten las tareas, que los archivos y en laces queden en teamworks).
+* Subir tareas de ciclo 4
+* Verificar que el equipo use bien teamworks(que se registren los tiempos, que se comenten las tareas, que los archivos y enlaces queden en teamworks).
 * Actualizar la planeación y tareas específicas de acuerdo a los roles definidos.
 * Crear tareas administrativas en teamworks.
 * Definir tareas granulares. Semana a semana para evitar grandes integraciones.
@@ -11,14 +11,14 @@
 
 * Debe estar pendiente de Sonar y Travis, los issues, el cubrimiento de pruebas
 * Revisar si la deuda técnica aumenta.
-* Está pendiente de la definición y cumpliento de los objetivos de calidad.
+* Está pendiente de la definición y cumplimiento de los objetivos de calidad.
 * Crear y asignar tareas para mejorar las métricas de calidad.
 * Velar porque el código se encuentre documentado.
 
 
 ##Líder de desarrollo, Lider Web  - Laura Ariza
 
-* lidera construcción de artefactos - Tener requermientos claros.
+* lidera construcción de artefactos - Tener requerimientos claros.
 * Revisión de código.
 * Recuento de lo que se concluya en las reuniones.
 * Definir el diseño de los templates
