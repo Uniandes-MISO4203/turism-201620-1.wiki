@@ -31,11 +31,11 @@
 |R71|Implementado (acceder por detalles de trip en la barra derecha, el ícono del lapiz, de un cliente y agencia) | Diana Espitia | Rediseñar look and feel edit News   | S2 |
 |R72|Implementado (acceder por detalles de trip en la barra derecha, el ícono del lapiz, de un cliente y agencia) | Diana Espitia | Rediseñar look and feel list News | S2 |
 |R73|Implementado (acceder por detalles de trip en la barra derecha, el ícono del lapiz, de un cliente y agencia) | Diana Espitia | Rediseñar look and feel new News  | S2 |
-|R74|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel delete Rating | S3 |
-|R75|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel detail Rating | S2 |
-|R76|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel edit Rating | S3 |
-|R77|Implementado (acceder por trip item en wishlist de un client or Home trip detail) | Diego Salinas | Rediseñar look and feel list Rating | S4 |
-|R78| Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel new Rating | S4 |
+|R74|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel delete Rating, tener en cuenta que el rol cliente es quien crea los ratings y puede agregarle un comentario | S3 |
+|R75|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel detail Rating, tener en cuenta que el rol cliente es quien crea los ratings y puede agregarle un comentario | S2 |
+|R76|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel edit Rating , tener en cuenta que el rol cliente es quien crea los ratings y puede agregarle un comentario | S3 |
+|R77|Implementado (acceder por trip item en wishlist de un client or Home trip detail) | Diego Salinas | Rediseñar look and feel list Rating - Cualquier rol puede ver la lista de calificaciones en el detalle de un trip del home | S4 |
+|R78| Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel new Rating, tener en cuenta que el rol cliente es quien crea los ratings y puede agregarle un comentario| S4 |
 |R79| Implementado | Diego Salinas | Agregar campo comment a Rating   | S2 |
 |R80| Implementado | Laura Ariza   | Rediseñar look and feel delete Trip | S3 |
 |R81| Implementado | Laura Ariza   | Rediseñar look and feel detail Trip | S3 |
@@ -47,10 +47,10 @@
 |R87| Implementado | Diego Salinas/Diego Mahecha | Construcción listas de listas de chequeo | S4 |
 |R88| Implementado | Diego Salinas/Diego Mahecha | Documento fomal estrella de mar | S4 |
 |R89| Implementado | Diego Mahecha/Diego Salinas | Actualización de la Wiki   | S4 |
-|R90|              | Diego Prieto | Evaluacion listas de chequeo  | S4 |
-|R91|              | Diego Prieto | Documentación formal Análisis de costos de la calidad   | S4 |
-|R92|             | Diego Prieto | Documento formal (valor ganado)   | S4 |
-|R93|             | Diego Prieto | Presentacion Final  | S4 |
-|R94| Implementado| Diego Mahecha | Crear campo Image (Para que se pueda agregar una fotografía o avatar) en el perfil del cliente  | S4 |
+|R90| Implementado | Diego Prieto | Evaluacion listas de chequeo  | S4 |
+|R91| Implementado | Diego Prieto | Documentación formal Análisis de costos de la calidad   | S4 |
+|R92| Implementado | Diego Prieto | Documento formal (valor ganado)   | S4 |
+|R93| Implementado | Diego Prieto | Presentacion Final  | S4 |
+|R94| Implementado | Diego Mahecha | Crear campo Image (Para que se pueda agregar una fotografía o avatar) en el perfil del cliente  | S4 |
 |R95| Implementado | Laura Ariza | Rediseñar look and feel register | S2 |
 |R96| Implementado | Laura Ariza | Rediseñar look and feel login| S2 |
