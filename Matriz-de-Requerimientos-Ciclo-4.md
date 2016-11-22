@@ -46,7 +46,7 @@
 |R86| Implementado | Diego Salinas | Planeacion de tareas en el teamworks   | S4 |
 |R87| Implementado | Diego Salinas/Diego Mahecha | Construcción listas de listas de chequeo | S4 |
 |R88| Implementado | Diego Salinas/Diego Mahecha | Documento fomal estrella de mar | S4 |
-|R89| Implementado | Diego Mahecha | Actualización de la Wiki   | S4 |
+|R89| Implementado | Diego Mahecha/Diego Salinas | Actualización de la Wiki   | S4 |
 |R90|              | Diego Prieto | Evaluacion listas de chequeo  | S4 |
 |R91|              | Diego Prieto | Documentación formal Análisis de costos de la calidad   | S4 |
 |R92|             | Diego Prieto | Documento formal (valor ganado)   | S4 |
