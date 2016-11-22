@@ -18,9 +18,9 @@
 |R58| Implementado | Diana Espitia | Rediseñar look and feel edit Faq   | S2 |
 |R59| Implementado | Diana Espitia | Rediseñar look and feel list Faq   | S2 |
 |R60| Implementado | Diana Espitia | Rediseñar look and feel new Faq    | S2 |
-|R61|              | Laura Ariza | Agregar comments (commentsView) en el home | S3 |
-|R62|             | Laura Ariza | Agregar faqs (faqsView) en el home  | S3 |
-|R63|             | Laura Ariza | Agregar news (newsView) en el home  | S3 |
+|R61| Implementado | Laura Ariza | Agregar comments (commentsView) en el home | S3 |
+|R62| Implementado | Laura Ariza | Agregar faqs (faqsView) en el home  | S3 |
+|R63| Implementado | Laura Ariza | Agregar news (newsView) en el home  | S3 |
 |R64|Implementado | Diego Salinas | Rediseñar look and feel delete Item in Wishlist | S4 |
 |R65|Implementado | Diego Salinas | Rediseñar look and feel detail Item in Wishlist | S4 |
 |R66|Implementado | Diego Salinas | Rediseñar look and feel edit Item in Wishlist | S4 |
@@ -37,11 +37,11 @@
 |R77|Implementado (acceder por trip item en wishlist de un client or Home trip detail) | Diego Salinas | Rediseñar look and feel list Rating | S4 |
 |R78| Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel new Rating | S4 |
 |R79| Implementado | Diego Salinas | Agregar campo comment a Rating   | S2 |
-|R80|             | Laura Ariza   | Rediseñar look and feel delete Trip | S3 |
-|R81|             | Laura Ariza   | Rediseñar look and feel detail Trip | S3 |
-|R82|             | Laura Ariza   | Rediseñar look and feel edit Trip   | S3 |
-|R83|             | Laura Ariza   | Rediseñar look and feel list Trip   | S3 |
-|R84|             | Laura Ariza   | Rediseñar look and feel new Trip    | S3 |
+|R80| Implementado | Laura Ariza   | Rediseñar look and feel delete Trip | S3 |
+|R81| Implementado | Laura Ariza   | Rediseñar look and feel detail Trip | S3 |
+|R82| Implementado | Laura Ariza   | Rediseñar look and feel edit Trip   | S3 |
+|R83| Implementado | Laura Ariza   | Rediseñar look and feel list Trip   | S3 |
+|R84| Implementado | Laura Ariza   | Rediseñar look and feel new Trip    | S3 |
 |R85| Implementado | Diego Salinas | Corrección de estilos y roles en el menu principal | S4 |
 |R86| Implementado | Diego Salinas | Planeacion de tareas en el teamworks   | S4 |
 |R87| Implementado | Diego Salinas/Diego Mahecha | Construcción listas de listas de chequeo | S4 |
