@@ -13,11 +13,11 @@
 |R53| Implementado | Diego Mahecha | Rediseñar look and feel edit Client   | S3 |
 |R54| Implementado | Diego Mahecha | Rediseñar look and feel list Client   | S4 |
 |R55| Implementado | Diego Mahecha | Rediseñar look and feel new Client    | S4 |
-|R56| Implementado | Diana Espitia | Rediseñar look and feel delete Faq | S2 |
-|R57| Implementado | Diana Espitia | Rediseñar look and feel detail Faq | S2 |
-|R58| Implementado | Diana Espitia | Rediseñar look and feel edit Faq   | S2 |
-|R59| Implementado | Diana Espitia | Rediseñar look and feel list Faq   | S2 |
-|R60| Implementado | Diana Espitia | Rediseñar look and feel new Faq    | S2 |
+|R56| Implementado (acceder por agency) | Diana Espitia | Rediseñar look and feel delete Faq | S2 |
+|R57| Implementado (acceder por agency)| Diana Espitia | Rediseñar look and feel detail Faq | S2 |
+|R58| Implementado (acceder por agency)| Diana Espitia | Rediseñar look and feel edit Faq   | S2 |
+|R59| Implementado (acceder por agency)| Diana Espitia | Rediseñar look and feel list Faq   | S2 |
+|R60| Implementado (acceder por agency)| Diana Espitia | Rediseñar look and feel new Faq    | S2 |
 |R61| Implementado | Laura Ariza | Agregar comments (commentsView) en el home | S3 |
 |R62| Implementado | Laura Ariza | Agregar faqs (faqsView) en el home  | S3 |
 |R63| Implementado | Laura Ariza | Agregar news (newsView) en el home  | S3 |
@@ -26,11 +26,11 @@
 |R66|Implementado | Diego Salinas | Rediseñar look and feel edit Item in Wishlist | S4 |
 |R67|Implementado | Diego Mahecha | Rediseñar look and feel list Item in Wishlist | S4 |
 |R68|Implementado | Diego Mahecha | Rediseñar look and feel new Item in Wishlist   | S4 |
-|R69|Implementado | Diana Espitia | Rediseñar look and feel delete News | S2 |
-|R70|Implementado | Diana Espitia | Rediseñar look and feel detail News | S2 |
-|R71|Implementado | Diana Espitia | Rediseñar look and feel edit News   | S2 |
-|R72|Implementado | Diana Espitia | Rediseñar look and feel list News | S2 |
-|R73|Implementado | Diana Espitia | Rediseñar look and feel new News  | S2 |
+|R69|Implementado (acceder por detalles de trip en la barra derecha, el ícono del lapiz, de un cliente y agencia) | Diana Espitia | Rediseñar look and feel delete News | S2 |
+|R70|Implementado (acceder por detalles de trip en la barra derecha, el ícono del lapiz, de un cliente y agencia) | Diana Espitia | Rediseñar look and feel detail News | S2 |
+|R71|Implementado (acceder por detalles de trip en la barra derecha, el ícono del lapiz, de un cliente y agencia) | Diana Espitia | Rediseñar look and feel edit News   | S2 |
+|R72|Implementado (acceder por detalles de trip en la barra derecha, el ícono del lapiz, de un cliente y agencia) | Diana Espitia | Rediseñar look and feel list News | S2 |
+|R73|Implementado (acceder por detalles de trip en la barra derecha, el ícono del lapiz, de un cliente y agencia) | Diana Espitia | Rediseñar look and feel new News  | S2 |
 |R74|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel delete Rating | S3 |
 |R75|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel detail Rating | S2 |
 |R76|Implementado (acceder por trip item en wishlist de un client) | Diego Salinas | Rediseñar look and feel edit Rating | S3 |
