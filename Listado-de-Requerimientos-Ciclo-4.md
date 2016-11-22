@@ -51,3 +51,4 @@
 |R91|              | Diego Prieto | Documentación formal Análisis de costos de la calidad   | S4 |
 |R92|             | Diego Prieto | Documento formal (valor ganado)   | S4 |
 |R93|             | Diego Prieto | Presentacion Final  | S4 |
+|R94| Implementado| Diego Mahecha | Crear campo Image (Para que se pueda agregar una fotografía o avatar) en el perfil del cliente  | S4 |
