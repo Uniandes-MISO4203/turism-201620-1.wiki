@@ -52,3 +52,5 @@
 |R92|             | Diego Prieto | Documento formal (valor ganado)   | S4 |
 |R93|             | Diego Prieto | Presentacion Final  | S4 |
 |R94| Implementado| Diego Mahecha | Crear campo Image (Para que se pueda agregar una fotografía o avatar) en el perfil del cliente  | S4 |
+|R95| Implementado | Laura Ariza | Rediseñar look and feel register | S2 |
+|R96| Implementado | Laura Ariza | Rediseñar look and feel login| S2 |
